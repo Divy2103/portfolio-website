@@ -32,7 +32,9 @@ export function Contact() {
           </a>
 
           <a
-            href="#"
+            href="https://www.linkedin.com/in/divy-kaila-833b27272/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group flex flex-col items-center gap-3 p-6 rounded-lg border border-border hover:border-primary/50 hover:bg-card/30 transition-smooth text-center"
           >
             <Linkedin className="w-5 h-5 text-primary" />
@@ -41,7 +43,9 @@ export function Contact() {
           </a>
 
           <a
-            href="#"
+            href="https://github.com/Divy2103"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group flex flex-col items-center gap-3 p-6 rounded-lg border border-border hover:border-primary/50 hover:bg-card/30 transition-smooth text-center"
           >
             <Github className="w-5 h-5 text-primary" />
@@ -51,9 +55,11 @@ export function Contact() {
         </div>
 
         <div className="flex justify-center mb-16">
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-            Download Full Resume
+          <a href="/Divy_Kaila_Data_Engineer_Resume.pdf" download="Divy_Kaila_Data_Engineer_Resume.pdf">
+          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground cursor-pointer">
+            Download Resume
           </Button>
+          </a>
         </div>
 
         {/* Footer */}

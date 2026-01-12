@@ -27,8 +27,8 @@ export function Education() {
                   <GraduationCap className="w-5 h-5 text-primary" />
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-bold text-foreground">{edu.degree}</h3>
-                  <p className="text-lg font-medium text-primary mb-1">{edu.institution}</p>
+                  <h3 className="text-xl font-bold text-primary">{edu.degree}</h3>
+                  <p className="text-lg font-medium text-foreground mb-1">{edu.institution}</p>
                   <p className="text-sm text-muted-foreground mb-3">
                     {edu.period} • {edu.location}
                   </p>
